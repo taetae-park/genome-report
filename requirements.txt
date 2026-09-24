@@ -1,0 +1,8 @@
+# 강의에서 새 패키지를 설치하면 여기에 한 줄 추가하면 됩니다.
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyterlab
+openpyxl

@@ -1,0 +1,25 @@
+# ── 가상환경 (절대 깃허브에 올리지 않습니다. requirements.txt로 복원됩니다) ──
+.venv/
+venv/
+env/
+
+# ── 파이썬 캐시 ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ── OS가 자동으로 만드는 잡파일 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── 에디터 설정 ──
+.vscode/
+.idea/
+
+# ── 100MB 넘는 대용량 데이터는 여기에 넣고 주석을 푸세요 ──
+# data/raw/big_file.csv
+
+# ── 비밀번호/API 키 ──
+.env
